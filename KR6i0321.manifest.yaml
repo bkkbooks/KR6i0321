@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6i0321/v1
+canonical_location: https://kanripo.org/bkk/KR6i0321/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6i0321_001.yaml, hash: 'sha256:06b8872d50ad0b09846caa7810a72f20bae02b4c8ce16c97e541b4a3038e2910'}
+  - {seq: 2, filename: KR6i0321_002.yaml, hash: 'sha256:11e386d36fa7ab34db57f1aa6b56c3c7f977f2a382c6ef22f842cfebfe4a8723'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0321_001.markers.yaml, hash: 'sha256:6721dc4d6c141be7854bcdf18baf282f274f40f4db61cadf039b77ea8ddfeb8e'}
+  - {seq: 2, role: markers, filename: assets/KR6i0321_002.markers.yaml, hash: 'sha256:6573fd88a9b1442462e4f0533fc90622e0037ed8a3e550675c00e6e65f8cd94c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1092
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2080
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0321_T_002-0825b04.h.2
+    span:
+    - body
+    - 0
+    - 2080
+  label: 金勝王經祕密伽陀
+  type: section
+  level: 2
+metadata:
+  identifiers:
+    krp: KR6i0321
+    canon: T
+    vol: '56'
+    'no': '2199'
+  tags:
+    kr-categories: KR6i
+  source:
+    repository: tls-texts
+    path: data/tls/KR6i0321.xml
+  edition:
+    short: bkk
+hash: sha256:d73e8243e9a2834f8c3239a263116d41c18a9ec13c3e2a8855c9ecc9d0ac8a45
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
